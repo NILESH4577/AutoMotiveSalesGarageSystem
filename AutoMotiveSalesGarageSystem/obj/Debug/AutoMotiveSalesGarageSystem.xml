@@ -1,0 +1,286 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+AutoMotiveSalesGarageSystem
+</name>
+</assembly>
+<members>
+<member name="T:AutoMotiveSalesGarageSystem.My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:AutoMotiveSalesGarageSystem.My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:AutoMotiveSalesGarageSystem.My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="P:AutoMotiveSalesGarageSystem.My.Resources.Resources.back_to_50px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:AutoMotiveSalesGarageSystem.My.Resources.Resources.close_error_pngrepo_com">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:AutoMotiveSalesGarageSystem.My.Resources.Resources.databselogo">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:AutoMotiveSalesGarageSystem.My.Resources.Resources.dealer">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:AutoMotiveSalesGarageSystem.My.Resources.Resources.dealer1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:AutoMotiveSalesGarageSystem.My.Resources.Resources.dwaler1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:AutoMotiveSalesGarageSystem.My.Resources.Resources.Logout">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:AutoMotiveSalesGarageSystem.My.Resources.Resources.owner">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:AutoMotiveSalesGarageSystem.My.Resources.Resources.register">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:AutoMotiveSalesGarageSystem.My.Resources.Resources.registered_vehicles">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:AutoMotiveSalesGarageSystem.My.Resources.Resources.sellvehicle">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:AutoMotiveSalesGarageSystem.My.Resources.Resources.show_pass">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:AutoMotiveSalesGarageSystem.My.Resources.Resources.soldvehicles">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:AutoMotiveSalesGarageSystem.My.Resources.Resources.vehiclereciept">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:AutoMotiveSalesGarageSystem.My.Resources.Resources.vehiclereciept1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSet">
+<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSet.adminloginDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSet.regvehicleownerDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSet.reportsDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSet.userloginDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSet.vehiclebuyerregDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSet.vehicleregDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSet.vehiclereservationDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSet.adminloginRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSet.regvehicleownerRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSet.reportsRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSet.userloginRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSet.vehiclebuyerregRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSet.vehicleregRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSet.vehiclereservationRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSet.adminloginRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSet.regvehicleownerRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSet.reportsRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSet.userloginRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSet.vehiclebuyerregRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSet.vehicleregRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSet.vehiclereservationRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSetTableAdapters.adminloginTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSetTableAdapters.regvehicleownerTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSetTableAdapters.reportsTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSetTableAdapters.userloginTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSetTableAdapters.vehiclebuyerregTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSetTableAdapters.vehicleregTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSetTableAdapters.vehiclereservationTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSetTableAdapters.TableAdapterManager">
+<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member>
+<member name="M:AutoMotiveSalesGarageSystem.automobileDBDataSetTableAdapters.TableAdapterManager.UpdateUpdatedRows(AutoMotiveSalesGarageSystem.automobileDBDataSet,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Update rows in top-down order.
+</summary>
+</member>
+<member name="M:AutoMotiveSalesGarageSystem.automobileDBDataSetTableAdapters.TableAdapterManager.UpdateInsertedRows(AutoMotiveSalesGarageSystem.automobileDBDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Insert rows in top-down order.
+</summary>
+</member>
+<member name="M:AutoMotiveSalesGarageSystem.automobileDBDataSetTableAdapters.TableAdapterManager.UpdateDeletedRows(AutoMotiveSalesGarageSystem.automobileDBDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Delete rows in bottom-up order.
+</summary>
+</member>
+<member name="M:AutoMotiveSalesGarageSystem.automobileDBDataSetTableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member>
+<member name="M:AutoMotiveSalesGarageSystem.automobileDBDataSetTableAdapters.TableAdapterManager.UpdateAll(AutoMotiveSalesGarageSystem.automobileDBDataSet)">
+<summary>
+Update all changes to the dataset.
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSetTableAdapters.TableAdapterManager.UpdateOrderOption">
+<summary>
+Update Order Option
+</summary>
+</member>
+<member name="T:AutoMotiveSalesGarageSystem.automobileDBDataSetTableAdapters.TableAdapterManager.SelfReferenceComparer">
+<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member>
+</members>
+</doc>

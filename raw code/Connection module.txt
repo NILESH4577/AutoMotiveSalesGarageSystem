@@ -1,0 +1,6 @@
+Imports System.Data.OleDb
+Module connection
+    Public con As New OleDbConnection("Provider=Microsoft.ACE.OLEDB.12.0;Data Source=E:\\automobileDB.accdb")
+    Public rs As New OleDbDataAdapter
+
+End Module
